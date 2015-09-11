@@ -1,1 +1,0 @@
-This website was created in its entirety by Ralph Barhydt using a template (bicycle club template # 53528) from Template Monster.  He did an outstanding job.
